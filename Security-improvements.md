@@ -1,6 +1,8 @@
-XSS - Vulnerabilities are a theme for js and css.
+XSS - Vulnerabilities are a theme for js and css.  
 
-Here are the most effective and straightforward ways to make your ckeditor.js less vulnerable, ranked from most impactful to least.
+Typesetter Cms uses ckeditor 4.22 , which has some minor security wholes in comparison with the licensed paid higher versions. 
+
+* Here are the most effective and straightforward ways to make your ckeditor.js less vulnerable, ranked from most impactful to least (if You want to improve security).
 
 1. The Most Important Step: Strong Server-Side Filtering
 
@@ -60,6 +62,9 @@ A well-configured CSP can prevent a browser from executing an inline script inje
 A basic policy that disallows inline scripts would look like this:
 ````
 Content-Security-Policy: script-src 'self' https://trusted-cdn.com;
+
+* Ckeditor is a Js-File, and therefore a [CSP-Policy](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features) in the htaccess can block JS-XSS.
+
 ````
 This header tells the browser to only execute JavaScript files that are loaded from your own domain ('self') or from a trusted Content Delivery Network. 
 
