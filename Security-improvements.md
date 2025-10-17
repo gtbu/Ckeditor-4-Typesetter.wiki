@@ -62,10 +62,9 @@ A well-configured CSP can prevent a browser from executing an inline script inje
 A basic policy that disallows inline scripts would look like this:
 ````
 Content-Security-Policy: script-src 'self' https://trusted-cdn.com;
-
+````
 * Ckeditor is a Js-File, and therefore a [CSP-Policy](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features) in the htaccess can block JS-XSS.
 
-````
 This header tells the browser to only execute JavaScript files that are loaded from your own domain ('self') or from a trusted Content Delivery Network. 
 
 It will block all inline scripts (<script>alert('XSS')</script>), which is a major defense against XSS. Implementing a CSP can be complex, but it provides a powerful layer of security.
