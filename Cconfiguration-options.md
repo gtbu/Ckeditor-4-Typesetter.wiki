@@ -1,19 +1,19 @@
-CKEditor 4.22 internally uses the configuration options in config.js or directly via JavaScript to control HTML output behavior, including how and whether nonbreaking spaces (&nbsp; or @nbsp;) and placeholders like `` <p>&nbsp;</p> `` are inserted.
+CKEditor 4.22 internally uses the configuration options in config.js or directly via JavaScript to control HTML output behavior, including how and whether nonbreaking spaces ```` (&nbsp; or @nbsp;)```` and placeholders like `` <p>&nbsp;</p> `` are inserted.
 
 To restrict automatic replacement with @nbsp; or placeholder paragraphs, there isn't a single "ini" option, but the following settings are relevant:
 
 * Preventing Empty Paragraphs
-The setting config.fillEmptyBlocks = false; ensures that empty block elements like <p> are not automatically filled with &nbsp;.
+The setting ````config.fillEmptyBlocks = false; ```` ensures that empty block elements like ````<p>```` are not automatically filled with &nbsp;.
 
 By default, CKEditor will attempt to make empty paragraphs visible. This is helpful for editing but often undesirable when inserting code.
 
 * Preventing Space Replacement
-Using config.entities = false; The automatic rewriting of spaces in HTML entities (like &nbsp;) can be reduced.
+Using ````config.entities = false;```` The automatic rewriting of spaces in HTML entities ````(like &nbsp;) ````can be reduced.
 
 Note that CKEditor sometimes still requires such entities for correct HTML rendering between inline elements. There is no perfect way to completely disable this, as rendering is also browser-dependent.
 
 * Avoiding ````<p>&nbsp;</p>````
-Copied material, especially from Word/LibreOffice, often produces empty paragraphs with &nbsp;. Setting `config.forcePasteAsPlainText = true;` pastes plain text, thus eliminating these formatting elements.
+Copied material, especially from Word/LibreOffice, often produces empty paragraphs with &nbsp;. Setting```` `config.forcePasteAsPlainText = true;` ````pastes plain text, thus eliminating these formatting elements.
 
 Additionally, it can be helpful to implement custom logic using custom paste filters and the `paste` event in the editor to remove unwanted tags.
 
