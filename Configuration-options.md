@@ -38,4 +38,4 @@ If your workflow relies on using only <br> instead of ````<p>````, the default b
 
 The settings shown here largely reduce the unwanted insertion of &nbsp; and ````<p>&nbsp;</p>````, but it is not always possible to prevent it completely in certain copy scenarios.
 
-*** In Typesettercms such parameters are added in include/tool/Editing.php ~ around line 640 and not in config.js !
+*** In Typesettercms such parameters are added in [include/tool/Editing.php](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/tool/Editing.php#L630)  around line 640 and not in config.js !
