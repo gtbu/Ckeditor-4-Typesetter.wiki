@@ -59,7 +59,7 @@ protects PHP code blocks (e.g., <?php ... ?>) from being removed or modified by 
     // Add this line to protect PHP code
     editor.config.protectedSource.push( /<\?[\s\S]*?\?>/g );
 ````
-You can now instead of:
+You can use
 ````
 {{Title}}
 ````
