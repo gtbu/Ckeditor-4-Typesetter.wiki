@@ -39,3 +39,13 @@ If your workflow relies on using only <br> instead of ````<p>````, the default b
 The settings shown here largely reduce the unwanted insertion of &nbsp; and ````<p>&nbsp;</p>````, but it is not always possible to prevent it completely in certain copy scenarios.
 
 *** In Typesettercms such parameters are added in [include/tool/Editing.php](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/tool/Editing.php#L630)  around line 640 and not in config.js !
+
+
+## Php in Ckeditor 
+For security reasons, Typesetter prevents the direct insertion of PHP into the text [automatic commenting](http://typesetter5.bplaced.net/PHP).
+
+A line in Ckeditor's config.js 
+````
+ CKEDITOR.config.protectedSource.push(/<\?[\s\S]*?\?>/g); 
+````
+protects PHP code blocks (e.g., <?php ... ?>) from being removed or modified by the CKEditor filter. CKEditor filters potentially dangerous tags by default for security reasons, but this rule preserves them in the source code—however, they become invisible and uneditable in WYSIWYG mode. This is useful for storing PHP snippets within content without them being executed or destroyed.
