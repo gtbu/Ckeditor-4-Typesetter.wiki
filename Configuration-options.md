@@ -59,3 +59,13 @@ protects PHP code blocks (e.g., <?php ... ?>) from being removed or modified by 
     // Add this line to protect PHP code
     editor.config.protectedSource.push( /<\?[\s\S]*?\?>/g );
 ````
+You can now instead of:
+````
+{{Title}}
+````
+Use this PHP code:
+````    
+<?php echo $page->title; ?>
+````
+To make {{Title}} actually work (i.e., be replaced by the real title), you must use a Plugin or add Custom PHP code.
+  
