@@ -64,7 +64,8 @@ You can use
 {{Title}}
 ````
 To make {{Title}} actually work (i.e., be replaced by the real title), you must use a Plugin or add Custom PHP code.
-To use this PHP code (evtl. function rmPHP(&$text) needs further modification):
+
+* To use the following  PHP code (evtl. function rmPHP(&$text) needs further modification):
 ````    
 <?php echo $page->title; ?>
 ````
