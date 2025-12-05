@@ -51,3 +51,11 @@ A line in Ckeditor's config.js
 protects PHP code blocks (e.g., <?php ... ?>) from being removed or modified by the CKEditor filter. CKEditor filters potentially dangerous tags by default for security reasons, but this rule preserves them in the source code—however, they become invisible and uneditable in WYSIWYG mode. This is useful for storing PHP snippets within content without them being executed or destroyed.
 
 * Add the above code to [/include/js/ckeditor_config.js](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/js/ckeditor_config.js) : 
+````
+59 editor.config.codemirror = {
+        enableCodeFolding: false
+    }
+
+    // Add this line to protect PHP code
+    editor.config.protectedSource.push( /<\?[\s\S]*?\?>/g );
+````
