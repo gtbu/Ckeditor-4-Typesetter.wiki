@@ -42,7 +42,7 @@ The settings shown here largely reduce the unwanted insertion of &nbsp; and ````
 
 
 ## Php in Ckeditor 
-For security reasons, Typesetter prevents the direct insertion of PHP into the text [automatic commenting](http://typesetter5.bplaced.net/PHP).
+For security reasons (multiuser). Typesettercms prevents the direct insertion of PHP into the text [automatic commenting](http://typesetter5.bplaced.net/PHP). A common safe solution is to restrict the usage of PHP to certified functions.
 
 A line in Ckeditor's config.js 
 ````
